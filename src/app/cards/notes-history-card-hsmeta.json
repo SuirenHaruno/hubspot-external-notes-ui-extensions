@@ -1,0 +1,10 @@
+{
+  "uid": "external_note_history_demo",
+  "type": "card",
+  "config": {
+    "name": "External Notes History",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/NotesHistoryCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}

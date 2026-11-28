@@ -1,0 +1,10 @@
+{
+  "uid": "external_note_entry_demo",
+  "type": "card",
+  "config": {
+    "name": "External Contact Note",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/NewCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}
