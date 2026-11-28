@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+.hubspot/
+.hs/
+.hscli/
+hubspot.config.yml
+hubspot.config.yaml
+local.json
+*.log
+*.pem
+*.key
+.DS_Store
+Thumbs.db
